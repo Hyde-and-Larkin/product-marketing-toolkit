@@ -26,6 +26,8 @@ Fill-in templates for your product marketing source of truth: company, positioni
 | [`discovery-questions`](skills/discovery-questions/SKILL.md) | SPIN-style discovery and trap-setting questions by segment, persona, and deal stage. |
 | [`launch-scorecard`](skills/launch-scorecard/SKILL.md) | Grades launches after they ship on one number agreed in advance, ranks them against past launches at the same month, and decides scale, hold, or stop. |
 | [`wedge-finder`](skills/wedge-finder/SKILL.md) | Finds the first job and segment to win: the first job the product can finish, scored on volume, clear result, budget and pain, plus a market-openness test. |
+| [`gtm-motion-diagnostic`](skills/gtm-motion-diagnostic/SKILL.md) | Names the growth engine, finds the slowest stage from demand to close, checks word of mouth, paid share and virality, and returns three fixes plus what not to do yet. |
+| [`design-partner-program`](skills/design-partner-program/SKILL.md) | Designs a paid design-partner program: selection criteria, a terms outline, a partner scorecard, and time-to-live metrics. |
 
 ### Playbooks (`playbooks/`)
 

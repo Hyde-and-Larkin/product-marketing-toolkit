@@ -30,3 +30,5 @@ This repository is a product marketing toolkit: context templates plus skills fo
 | `discovery-questions` | write discovery questions for sales conversations |
 | `launch-scorecard` | grade launches after they ship, or set success thresholds before one ships |
 | `wedge-finder` | decide which job or segment to win first |
+| `gtm-motion-diagnostic` | figure out why growth is stuck, or whether to hire sales or spend on ads |
+| `design-partner-program` | choose first customers or design a paid pilot |
