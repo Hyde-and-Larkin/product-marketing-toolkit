@@ -24,6 +24,8 @@ Fill-in templates for your product marketing source of truth: company, positioni
 | [`messaging-framework`](skills/messaging-framework/SKILL.md) | Layered messaging from category to differentiation, pain-to-platform mapping, positioning statement, claims bank. |
 | [`battlecard`](skills/battlecard/SKILL.md) | One-competitor sales battlecard: why we win, traps, objection handling, switcher plays. |
 | [`discovery-questions`](skills/discovery-questions/SKILL.md) | SPIN-style discovery and trap-setting questions by segment, persona, and deal stage. |
+| [`launch-scorecard`](skills/launch-scorecard/SKILL.md) | Grades launches after they ship on one number agreed in advance, ranks them against past launches at the same month, and decides scale, hold, or stop. |
+| [`wedge-finder`](skills/wedge-finder/SKILL.md) | Finds the first job and segment to win: the first job the product can finish, scored on volume, clear result, budget and pain, plus a market-openness test. |
 
 ### Playbooks (`playbooks/`)
 
