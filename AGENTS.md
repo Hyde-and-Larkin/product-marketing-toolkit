@@ -32,3 +32,5 @@ This repository is a product marketing toolkit: context templates plus skills fo
 | `wedge-finder` | decide which job or segment to win first |
 | `gtm-motion-diagnostic` | figure out why growth is stuck, or whether to hire sales or spend on ads |
 | `design-partner-program` | choose first customers or design a paid pilot |
+| `founder-linkedin-system` | post more on LinkedIn, set up team posting, or score a draft post |
+| `warm-path-outreach` | get warm intros or write targeted outreach to investors, partners, accounts, or hiring managers |
