@@ -164,6 +164,9 @@ Launches are categorized into three tiers based on their impact and required eff
 - Document lessons learned
 - Plan ongoing enablement and support
 
+**T+30 and after**
+- Hand off to the `launch-scorecard` skill: log the launch's agreed value number monthly and decide scale, hold, or stop against thresholds set before launch
+
 ## Launch Readiness Checklist
 
 This comprehensive checklist ensures all workstreams stay coordinated.

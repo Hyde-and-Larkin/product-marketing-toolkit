@@ -28,3 +28,5 @@ This repository is a product marketing toolkit: context templates plus skills fo
 | `messaging-framework` | build or rebuild messaging and value props |
 | `battlecard` | build a sales battlecard against one competitor |
 | `discovery-questions` | write discovery questions for sales conversations |
+| `launch-scorecard` | grade launches after they ship, or set success thresholds before one ships |
+| `wedge-finder` | decide which job or segment to win first |
