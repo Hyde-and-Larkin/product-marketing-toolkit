@@ -428,6 +428,17 @@ When creating a messaging framework document:
 - Differentiation points
 - Trap-setting questions
 
+## Structure rules (v2)
+
+- **SCQA opener.** Open the core narrative with Situation (what's true today), Complication (what changed or broke), Question (what the buyer now has to decide), Answer (your product's answer). It works for a homepage hero, a deck's first three slides, and a launch post.
+- **Action titles.** Every section head or slide title is a full sentence that states the point ("Teams lose a day a week to manual handoffs"), not a topic ("The problem"). Run the title-only test from `positioning-review`.
+- **Before → after market shift.** Show how the market worked before and how it works now. The shift explains why now, without a TAM slide.
+- **One promise.** Lead with a single promise, not five features. The other benefits support it further down. If you can't choose, the positioning isn't finished.
+
+## Common failure
+
+**Leading with five features instead of one promise.** Every team wants its feature in the headline, so the message becomes a list, and a list is easy to skim and hard to remember. Pick the one promise the buyer will repeat to a colleague and make everything else support it.
+
 ## Integration with Other GTM Activities
 
 **Sales Enablement**

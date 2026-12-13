@@ -551,6 +551,18 @@ The core principles remain:
 - Sales and support teams know what's landing
 - Create feedback loops and act on input
 
+## Launch rules from fast-shipping teams (v2)
+
+- **Agree the success number before launch.** Write the launch contract from `launch-scorecard` (one value number, how it's attributed, the thresholds) and include it in the launch brief. At T+30, hand off to `launch-scorecard`.
+- **Plan the cold start.** If the launch needs another side to show up (a marketplace, a community, an integration directory, a shared template library), name who fills the empty side on day one and how. Consider filling it yourself.
+- **Ship fast when demand repeats.** When many customers ask for the same thing in a short burst (often after a new model, platform change, or competitor exit), treat it as a launch trigger. Ship within days, at a lower tier if needed. That's when customers switch vendors.
+- **Give new capability to every customer at once** unless there's a clear reason to stage it (risk, capacity, pricing). Staged rollouts slow the word of mouth that a launch depends on.
+- **Using a scored audit?** If you run a readiness review that scores dimensions (for example buyer clarity, positioning, proof, competitive frame, messaging, distribution, and sales readiness), record the scores in the launch contract so `launch-scorecard` can compare readiness with results over time.
+
+## Common failure
+
+**Declaring success at T+30 without a number agreed before launch.** Every launch looks good on some metric. Without a number and thresholds written down before launch day, the retrospective picks the flattering one, and the team never learns which launches actually worked. Write the contract first.
+
 ## Integration with Other Frameworks
 
 This Launch Readiness Planner works alongside:

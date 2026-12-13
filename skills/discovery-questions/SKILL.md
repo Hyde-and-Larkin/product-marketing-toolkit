@@ -479,6 +479,22 @@ If a question lands well, ask more like it. If it falls flat, pivot.
 ❌ Asking next question while they're answering
 ✅ Actively listen, probe based on responses
 
+## Gap questions with numbers (v2)
+
+The strongest discovery builds a gap in numbers:
+
+1. **Current state:** "Where are you today?" Get a number (hours, cost, conversion, headcount).
+2. **Desired state:** "Where do you need to be, and by when?" Get a number and a date.
+3. **Obstacle:** "What's stopping you from getting there now?"
+
+Then dig: the first answer is usually vague. Use "Tell me more about that" and "Can you give me an example from the last month?" until the answer is specific. Recap the gap back in their numbers and confirm it before moving on.
+
+**Discovery before the demo.** Don't show the product until the gap is clear. A demo before discovery shows features the buyer didn't ask about, and each one is a new chance for an objection. Pitch only what maps to a problem they named.
+
+## Common failure
+
+**Accepting the first vague answer and moving to the demo.** "It's a pain to manage" isn't a problem you can sell to. It becomes one when you have the number, the cost, and the date it has to be fixed by. Dig twice before pitching.
+
 ## Integration with Sales Process
 
 **Discovery Feeds:**

@@ -539,6 +539,15 @@ Set calendar reminders for quarterly reviews. Make it someone's job to keep thes
 **Celebrate Wins**
 Share success stories where battlecards helped close deals. This reinforces usage.
 
+## Accuracy rules (v2)
+
+- **Confirmed vs. claimed.** Split competitor information into two columns: what you've confirmed (seen in the product, documented pricing, said by their customers) and what they claim in marketing. Reps should only attack confirmed facts.
+- **What not to overclaim.** Add a section listing the comparisons reps should *not* make: weaknesses you can't confirm, features they may have shipped since the card was written, and claims that sound good but invite a "that's not true" from the prospect. Date the card and review it when the competitor ships.
+
+## Common failure
+
+**Overclaiming a competitor weakness that a prospect then disproves.** One wrong claim in a call ("they don't support X", when they shipped X last month) costs the rep credibility for the rest of the deal. Keep the card to confirmed facts, date it, and list what not to say.
+
 ## Integration with GTM Strategy
 
 **Feeds Launch Planning:**

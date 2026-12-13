@@ -668,6 +668,37 @@ Train managers and specialists first. They multiply your impact.
 **Celebrate Wins**
 Share success stories of sellers using assets to close deals.
 
+## Additions (v2)
+
+### Sales Context doc (one page)
+
+Build it from won and lost deals and recent calls, not from the product team's view:
+
+- Who buys, in the buyer's own words, and what triggered the purchase
+- The three reasons deals were won, with a deal or call for each
+- The three reasons deals were lost, with the same
+- Objections in the prospect's exact words, and the answer that worked
+- What the best rep does that others don't
+
+Refresh it quarterly. It's the source every other asset should agree with.
+
+### Pre-call video
+
+A short video prospects watch before the first meeting or demo:
+
+1. Promise and proof: what changes for them, and one piece of evidence
+2. Old way vs. new way
+3. The common objections, answered one by one
+4. Customer proof: several short clips or quotes, each from a named, permissioned customer
+
+### Pre-built trust answers
+
+Prepare answers to security, legal and procurement questions before the first enterprise deal asks: data handling, security reviews and certifications, standard contract terms, AI usage and data training (if relevant). A stalled security review loses more deals than a weak pitch.
+
+## Common failure
+
+**Building assets from the product team's view instead of won and lost deals.** Enablement written from the roadmap explains features in the order they were built. Reps need the reasons customers actually bought, in the words they used. Start from the Sales Context doc, then write the assets.
+
 ## Integration with Launch Plan
 
 **Pre-Launch (T-30 to T-0):**
