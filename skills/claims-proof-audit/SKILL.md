@@ -59,3 +59,16 @@ For each claim with proof:
 - "Up to" is not a fix for an average you don't have.
 - Mechanism claims are the easiest to prove and the most underused. If an outcome claim can't be backed, suggest the mechanism behind it instead.
 - One strong, proven claim beats five soft ones. Recommend cutting before stacking.
+
+## Proof vs. promise pass (v2)
+
+Use this for decks, launch posts, and anything that makes claims about the future.
+
+1. **Circle every proof point:** each number, demo, named customer, and retention or growth figure.
+2. **Mark every promise:** each claim about what will happen (outcomes customers will get, growth the company will reach, what the product will do next).
+3. **Draw the dependencies.** For each promise, which proof points does it rest on? A promise that rests on proof marked "needs proof" or "cut" inherits that status.
+4. **Report the ratio:** how many claims are proof and how many are promise. A piece that is mostly promise with thin proof underneath is the riskiest kind.
+
+## Common failure
+
+**Checking each claim on its own and missing what rests on it.** A single unsupported stat can look minor, until you see that the headline promise, the pricing slide and the case study all lean on it. Run the proof vs. promise pass so the riskiest claim is the one that props up the most others, not just the one that sounds boldest.

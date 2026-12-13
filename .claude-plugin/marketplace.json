@@ -7,9 +7,9 @@
     {
       "name": "product-marketing-toolkit",
       "source": "./",
-      "description": "Product marketing skills for AI agents: competitive intel, positioning review, claims audit, launch readiness, enablement, messaging, battlecards, and discovery.",
-      "version": "0.1.0"
+      "description": "Product marketing skills for AI agents: positioning, competitive intel, claims audit, messaging, launches from readiness to scorecard, wedge finding, GTM diagnostics, design partners, outreach, LinkedIn, and sales.",
+      "version": "0.2.0"
     }
   ],
-  "description": "Product marketing skills for AI agents: competitive intel, positioning review, claims audit, launch readiness, enablement, messaging, battlecards, and discovery."
+  "description": "Product marketing skills for AI agents: positioning, competitive intel, claims audit, messaging, launches from readiness to scorecard, wedge finding, GTM diagnostics, design partners, outreach, LinkedIn, and sales."
 }

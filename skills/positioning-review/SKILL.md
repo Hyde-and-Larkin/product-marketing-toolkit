@@ -42,6 +42,16 @@ Use the structure in `output-template.md`.
 - Separate taste from judgment. If a note is preference ("I'd cut the em dashes"), label it as minor and keep it out of the top 3.
 - Be direct. The person asked for a review, not reassurance.
 
+## Extra tests (v2)
+
+- **Title-only test.** Read only the headlines (homepage section heads, or slide titles in a deck). Does the argument survive? If the titles alone don't say who it's for, what changes, and why this product, the body copy is doing work the structure should do.
+- **Category reframe.** Can the positioning be said in one line that changes how the buyer files the category (for example, "X isn't a place, it's how the work gets done")? If so, does the artifact use it? If not, note it as a question for a human.
+- **First-job check.** Does the artifact lead with the first job the product can finish end to end, or with the most impressive thing it might do? Leading with the impressive job invites a demo the product can't back. See `wedge-finder`.
+
+## Common failure
+
+**Polishing lines when the argument doesn't hold.** It's easy to return ten sharper sentences for a page whose structure never says who it's for. Run the title-only test first. If the argument fails there, that's the top fix, and line edits come after.
+
 ## Files
 
 - `rubric.md`: the six dimensions and what each score means

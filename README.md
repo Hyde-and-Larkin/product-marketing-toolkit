@@ -35,7 +35,7 @@ Fill-in templates for your product marketing source of truth: company, positioni
 
 ### Playbooks (`playbooks/`)
 
-Skills chained into real workflows: [launch a feature](playbooks/launch-a-feature.md) and [respond to a competitor](playbooks/competitive-response.md).
+Skills chained into real workflows: [launch a feature](playbooks/launch-a-feature.md), [respond to a competitor](playbooks/competitive-response.md), [respond to a burst of identical requests](playbooks/respond-to-a-request-burst.md), and [grow inside existing accounts](playbooks/grow-inside-existing-accounts.md).
 
 ## Quick start
 
@@ -80,7 +80,11 @@ Plain files, owned by you, readable by whichever AI tool you use next year.
 
 ## Status
 
-v0.1. The skills are built from working product marketing practice; worked examples against real, public companies are coming next. Issues and pull requests welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+v0.2. Sixteen skills, each ending with the way it most often goes wrong. Built from working product marketing practice; worked examples against real, public companies are coming next. Issues and pull requests welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+
+## Credits
+
+Several v0.2 skills and upgrades adapt frameworks from Guillermo Flor's company teardowns in [Product Market Fit](https://www.productmarketfit.tech) (Revolut, Cognition, Sierra, Daytona, Gamma, Kalshi, GC AI, the $100M GTM Playbook, and the Hormozi sales playbook), Sky Yang's [B2B LinkedIn benchmark](https://benchmark.useimagine.ai/research/state-of-b2b-linkedin), Alex Hormozi's public sales training, and Barbara Minto's pyramid principle (SCQA and action titles). Each skill names its sources. The wording is ours.
 
 ## About
 
