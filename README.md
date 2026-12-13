@@ -30,6 +30,8 @@ Fill-in templates for your product marketing source of truth: company, positioni
 | [`design-partner-program`](skills/design-partner-program/SKILL.md) | Designs a paid design-partner program: selection criteria, a terms outline, a partner scorecard, and time-to-live metrics. |
 | [`founder-linkedin-system`](skills/founder-linkedin-system/SKILL.md) | Baselines each poster's typical post, sets up a multi-department posting team and cadence, and scores drafts before they go out. |
 | [`warm-path-outreach`](skills/warm-path-outreach/SKILL.md) | Maps warm intro paths with evidence, builds a short dossier per target, writes short emails and forwardable intros, and runs a weekly follow-up review. |
+| [`market-sizing-by-lineage`](skills/market-sizing-by-lineage/SKILL.md) | Sizes a new category by its lineage: the three or four earlier categories that met the same need, how big each got, and who won, with a source for every number. |
+| [`funnel-break-finder`](skills/funnel-break-finder/SKILL.md) | Walks a sales funnel from reach to close, stops at the first number below target, and names that stage's fix. |
 
 ### Playbooks (`playbooks/`)
 
