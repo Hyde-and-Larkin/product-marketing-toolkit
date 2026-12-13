@@ -34,3 +34,5 @@ This repository is a product marketing toolkit: context templates plus skills fo
 | `design-partner-program` | choose first customers or design a paid pilot |
 | `founder-linkedin-system` | post more on LinkedIn, set up team posting, or score a draft post |
 | `warm-path-outreach` | get warm intros or write targeted outreach to investors, partners, accounts, or hiring managers |
+| `market-sizing-by-lineage` | size a new category with no market data, for a deck or positioning |
+| `funnel-break-finder` | find why sales numbers are down and which funnel stage to fix first |
