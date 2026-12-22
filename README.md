@@ -80,7 +80,7 @@ Plain files, owned by you, readable by whichever AI tool you use next year.
 
 ## Status
 
-v0.2. Sixteen skills, each ending with the way it most often goes wrong. Built from working product marketing practice; worked examples against real, public companies are coming next. Issues and pull requests welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+v0.2. Sixteen skills, each ending with the way it most often goes wrong. Built from working product marketing practice; worked examples against real, public companies are in [examples/](examples/), starting with [wedge-finder on Cursor](examples/wedge-finder-cursor.md). Issues and pull requests welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits
 
