@@ -78,6 +78,10 @@ Plain files, owned by you, readable by whichever AI tool you use next year.
 - **Findings and judgment stay separate.** Sourced facts, inferences, and recommendations are labeled differently.
 - **Review, don't just generate.** The most useful thing an agent can do with marketing copy is tell you what's wrong with it.
 
+## Want a second read on your launch?
+
+Launching in the next 2 to 8 weeks? Wade at Hyde & Larkin can review it himself. Run the free skills and you get your AI's read. Buy the Launch Readiness Audit and you get Wade's: every piece of your launch read together, and the five things he'd change first. $750, five business days. Email [founder@hydelarkin.com](mailto:founder@hydelarkin.com?subject=Launch%20Readiness%20Audit).
+
 ## Status
 
 v0.2. Sixteen skills, each ending with the way it most often goes wrong. Built from working product marketing practice; worked examples against real, public companies are in [examples/](examples/), starting with [wedge-finder on Cursor](examples/wedge-finder-cursor.md). Issues and pull requests welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
