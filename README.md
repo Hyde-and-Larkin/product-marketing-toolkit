@@ -84,7 +84,7 @@ Launching in the next 2 to 8 weeks? Wade at Hyde & Larkin can review it himself.
 
 ## Status
 
-v0.2. Sixteen skills, each ending with the way it most often goes wrong. Built from working product marketing practice; worked examples against real, public companies are in [examples/](examples/), starting with [wedge-finder on Cursor](examples/wedge-finder-cursor.md). Issues and pull requests welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
+v0.2. Sixteen skills, each ending with the way it most often goes wrong. Built from working product marketing practice; worked examples against real, public companies are in [examples/](examples/), including [wedge-finder on Cursor](examples/wedge-finder-cursor.md), [gtm-motion-diagnostic on Gamma](examples/gtm-motion-diagnostic-gamma.md), and [market-sizing-by-lineage on Harvey](examples/market-sizing-by-lineage-harvey.md). Issues and pull requests welcome. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Credits
 
